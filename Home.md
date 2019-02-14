@@ -14,5 +14,5 @@
 
 * [初试相关FAQ](初试相关FAQ)
 * [复试相关FAQ](复试相关FAQ)
-* [PAT相关FAQ](PAT相关FAQ)
+* [PAT 相关FAQ](PAT相关FAQ)
 
