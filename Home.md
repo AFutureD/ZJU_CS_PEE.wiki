@@ -12,7 +12,7 @@
 
 # 浙大计算机考研FAQ
 
-* [初试相关](First_Examination)
-* [复试相关](Second_Examination)
-* [PAT相关](pat)
+* [初试相关FAQ](初试相关FAQ)
+* [复试相关FAQ](复试相关FAQ)
+* [PAT相关FAQ](PAT相关FAQ)
 
